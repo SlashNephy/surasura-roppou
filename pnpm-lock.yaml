@@ -9,20 +9,20 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/noto-sans-jp':
-        specifier: ^5.3.0
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.1
       '@fontsource-variable/noto-serif-jp':
-        specifier: ^5.3.0
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.1
       '@fontsource/biz-udgothic':
-        specifier: ^5.3.0
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.1
       '@fontsource/biz-udmincho':
-        specifier: ^5.3.0
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.1
       '@fontsource/zen-old-mincho':
-        specifier: ^5.3.0
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.1
       '@tanstack/react-router':
         specifier: ^1.170.17
         version: 1.172.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -784,20 +784,20 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/noto-sans-jp@5.3.2':
-    resolution: {integrity: sha512-cTSTDvPrhRmsn1Ks55chkQ364Tem6a0MVrFhgscMPf62CP6+vK27s3mLSZMyB0hwte7HafZ+g1EBtltPZGaJIA==}
+  '@fontsource-variable/noto-sans-jp@6.0.1':
+    resolution: {integrity: sha512-kb9740Yiw2GVmFrVT9wXOgDYWzOdd2MvpFECIf4QoY7e7SxZi0re1Txdz5ZESQ6+qw4O15auxJgV0V2tsddpUw==}
 
-  '@fontsource-variable/noto-serif-jp@5.3.2':
-    resolution: {integrity: sha512-WS2yK5Em+pdX4omFmg81VdJwNe6tstdddYFX2tZDF80sFuGa5TEspIUhPpIbQDwEkcdJuanMf0WcoxKLipEBnw==}
+  '@fontsource-variable/noto-serif-jp@6.0.1':
+    resolution: {integrity: sha512-ZI6N47bxIDWXyQhzdJXCUQU6L/is+OaNYmpr+Gkfc2TX7tmle0yiOHBA8c2f+uzEYrKfF8NDgxW6kbQlaBvdRQ==}
 
-  '@fontsource/biz-udgothic@5.3.1':
-    resolution: {integrity: sha512-3pLI6va8/kg+PSnA3EtR9u9RnGCA7ZF1+3SAc/NOrBKPcyeywwsIwxIPisT28jwK2CewRaVDllpCkkIrWrYutA==}
+  '@fontsource/biz-udgothic@6.0.1':
+    resolution: {integrity: sha512-pnGy1dT30HaeQ53VHaWA/K9S0SuRw0ldx1ejyMqUhPnHbRkJin77A96elVFJfoh+GojugpYm7Fnj9J+Hjmer9A==}
 
-  '@fontsource/biz-udmincho@5.3.1':
-    resolution: {integrity: sha512-YS9zr9r58++TZYAB/P9QKnd4aU5arnIg007jvATIKWnm/DrAPlV2cqm04Bj1BNRKTy7G9o7j/OYlm+wjfFtqtw==}
+  '@fontsource/biz-udmincho@6.0.1':
+    resolution: {integrity: sha512-f/y7GCcjqszeTvIYNg2yocx6hf7mcXWp4At5+YZL/dhd0NeBJ9wyR3hQ+jviYu3E/NVH/VDBQNQRt0Zp9heagQ==}
 
-  '@fontsource/zen-old-mincho@5.3.2':
-    resolution: {integrity: sha512-Fpzhjts1Qvcr18L/owGht3HtUTQ86AYwauI7rDJ51aC3OcmxVG9lnazHtKUPD2KL4tshJOph517bLMi0wQBKgg==}
+  '@fontsource/zen-old-mincho@6.0.1':
+    resolution: {integrity: sha512-VPFsQyNTh/JdsBf6FHfcSyLm3XqkP7HGCOneOk/3O1hTsPdGiW/X0uLeJkgFbgRhDxumplrmjtq7A2+OqniySA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -4694,15 +4694,15 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/noto-sans-jp@5.3.2': {}
+  '@fontsource-variable/noto-sans-jp@6.0.1': {}
 
-  '@fontsource-variable/noto-serif-jp@5.3.2': {}
+  '@fontsource-variable/noto-serif-jp@6.0.1': {}
 
-  '@fontsource/biz-udgothic@5.3.1': {}
+  '@fontsource/biz-udgothic@6.0.1': {}
 
-  '@fontsource/biz-udmincho@5.3.1': {}
+  '@fontsource/biz-udmincho@6.0.1': {}
 
-  '@fontsource/zen-old-mincho@5.3.2': {}
+  '@fontsource/zen-old-mincho@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
